@@ -96,6 +96,7 @@
         }
       ],
       "featureList": [
+        "VDI 2230 online-Rechner: was berechnet wird",
         "Vorspannkraft berechnen – Mindestwert und Streuung",
         "Anziehdrehmoment berechnen",
         "Sicherheiten: Fließen, Dauerhaltbarkeit, Flächenpressung",
@@ -251,7 +252,7 @@
         <div class="hero-grid">
           <div>
             <div class="eyebrow">Schraubenberechnung nach VDI 2230</div>
-            <h1>Schraube <em>berechnen</em> nach VDI 2230 – jeder Schritt belegt.</h1>
+            <h1>Schraube <em>berechnen</em> nach VDI 2230 – Online-Rechner mit Rechenweg.</h1>
             <p class="lead">Mit <strong>DT-ProfiSchraube</strong> berechnen Sie vorgespannte Schraubenverbindungen nach VDI 2230 Blatt 1. Das Programm zeigt jeden Rechenschritt mit allgemeiner Formel, eingesetzten Werten, Ergebnis und Quelle – eine Handrechnung lässt sich Zeile für Zeile danebenlegen.</p>
             <div class="actions">
               <a class="button primary" href="https://dietertepe.github.io/dt-profischraube-web/DT-ProfiSchraube_Test.html">Testversion jetzt starten <span aria-hidden="true">→</span></a>
@@ -322,6 +323,15 @@
           <p class="muted">Das im Programm hinterlegte VDI-2230-Beispiel „Hydraulikzylinder“: Durchsteckverbindung M12, Festigkeitsklasse 10.9, Klemmlänge 42 mm, Reibwerte μ<sub>G</sub> = μ<sub>K</sub> = 0,10, Axialkraft F<sub>A</sub> = 24,9 kN, drehmomentgesteuert angezogen. Alle Zahlen stammen aus dem Rechenweg des Programms.</p>
         </div>
         <div class="task-grid">
+          <article class="task" id="vdi-2230-rechner">
+            <h3>VDI 2230 online-Rechner: was berechnet wird</h3>
+            <p>Die VDI 2230 Blatt 1 beschreibt Schritt für Schritt, wie eine hochbeanspruchte Schraubenverbindung ausgelegt wird. DT-ProfiSchraube rechnet diese Schritte im Browser durch und zeigt zu jedem Ergebnis die Formel, die eingesetzten Werte und die Stelle in der Richtlinie.</p>
+            <div class="formula task-f">Nachgiebigkeiten von Schraube und verspannten Teilen, Kraftverhältnis Φ</div>
+            <div class="formula task-f">Vorspannkraftverlust durch Setzen F<sub>Z</sub></div>
+            <div class="formula task-f">Mindest- und Höchst-Montagevorspannkraft F<sub>Mmin</sub>, F<sub>Mmax</sub> (mit Anziehfaktor α<sub>A</sub>)</div>
+            <div class="formula task-f">zulässige Montagevorspannkraft F<sub>Mzul</sub> und Anziehdrehmoment M<sub>A</sub></div>
+            <div class="formula task-f">Sicherheiten gegen Fließen (S<sub>F</sub>), Dauerbruch (S<sub>D</sub>), Flächenpressung (S<sub>P</sub>) und Gleiten (S<sub>G</sub>)</div>
+          </article>
           <article class="task" id="vorspannkraft">
             <h3>Vorspannkraft berechnen – Mindestwert und Streuung</h3>
             <p>Die Mindest-Montagevorspannkraft deckt Klemmkraft, Betriebskraft und Setzverlust ab. Der Anziehfaktor α<sub>A</sub> berücksichtigt die Streuung beim Anziehen; die größte Vorspannkraft muss unter dem zulässigen Wert bleiben.</p>
@@ -404,6 +414,10 @@
           <h2>Fragen zu DT-ProfiSchraube</h2>
         </div>
         <div class="faq">
+          <details>
+            <summary>Gibt es einen VDI-2230-Rechner online?</summary>
+            <p>Ja. Die Testversion von DT-ProfiSchraube läuft direkt im Browser, ohne Installation und ohne Anmeldung. Sie rechnet nach VDI 2230 Blatt 1 und zeigt jeden Schritt mit Formel, Werten und Quelle – zwei durchgerechnete Beispiele (M12 und M16 10.9) stehen oben auf dieser Seite.</p>
+          </details>
           <details>
             <summary>Nach welcher Norm rechnet DT-ProfiSchraube?</summary>
             <p>Nach VDI 2230 Blatt 1 für hochbeanspruchte, zylindrische Einschraubenverbindungen. Jeder Rechenschritt nennt die zugehörige Stelle.</p>
